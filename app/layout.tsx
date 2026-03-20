@@ -20,7 +20,7 @@ const jetbrains = JetBrains_Mono({
 
 // HIER ZET JE DE VIEWPORT (Cruciaal voor mobiel!)
 export const metadata = {
-  title: "Tibo | Portfolio",
+  title: "Weather Lab Kids",
   description: "Grafisch Vormgever & Fotograaf",
   viewport: "width=device-width, initial-scale=1",
 }
